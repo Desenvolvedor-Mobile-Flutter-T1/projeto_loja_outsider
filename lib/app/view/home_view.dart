@@ -32,6 +32,7 @@ class _HomeViewState extends State<HomeView> {
   }
 
   double get _valorTotal {
+    //Getter para calcular o valor total em um único lugar "valor computado"
     double subtotal = _productModel.precoBase * _quantidade;
 
     if (_paraPresente) {
@@ -65,6 +66,7 @@ class _HomeViewState extends State<HomeView> {
             mainAxisAlignment: .spaceBetween,
             children: [
               Row(
+                //Bloco imagem e RadioButton
                 mainAxisAlignment: .spaceAround,
                 children: [
                   Column(
@@ -134,6 +136,7 @@ class _HomeViewState extends State<HomeView> {
               ),
               const Divider(),
               Row(
+                //Escolhar do tamanho
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   const Text(
@@ -160,6 +163,7 @@ class _HomeViewState extends State<HomeView> {
               ),
               const Divider(),
               Row(
+                //Escolha da quantidade
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   const Text(
@@ -196,8 +200,8 @@ class _HomeViewState extends State<HomeView> {
                 ],
               ),
               const Divider(),
-
               Row(
+                //Checbox se é pra presente
                 mainAxisAlignment: .spaceBetween,
                 children: [
                   Text(
@@ -213,7 +217,6 @@ class _HomeViewState extends State<HomeView> {
                 ],
               ),
               const Divider(),
-
               Text(
                 'Parcelas: $_parcelas x',
                 style: const TextStyle(
